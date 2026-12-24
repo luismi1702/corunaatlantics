@@ -7,3 +7,6 @@ assets/*.mp3
 assets/*.wav
 assets/**/*.mp4
 assets/**/*.mov
+
+# Intermedios del video de la camiseta (se rehacen con sus scripts)
+camiseta/tmp/

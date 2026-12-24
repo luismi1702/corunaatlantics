@@ -67,3 +67,14 @@ Misma idea, pero ninguna sede gana ni pierde partidos (5, 6, 3, 5, 6, 3, 5, 3, 5
 partidos: 12188 → 8828 km (−28 %) y 33 → 25 viajes, sin que ningún equipo empeore. Los Bisons
 pasan de 4 viajes a 2. Detalle de cada jornada en `liga-norte-propuesta-2.png`; la propuesta
 anterior (la que cambia el tamaño de las jornadas) está en `liga-norte-propuesta-1.png`.
+
+## J2 · domingo 13 dic 2026 · Gijón (organiza Norteños)
+
+Campo de Rugby de la Universidad Laboral. Horario que mandó FEFAPA el 4 dic:
+
+- 10:00 montaje · 10:30 calentamiento
+- 11:00 · Campo 1: Mariners M – Norteños · **Campo 2: Atlantics – Oviedo Phoenix**
+- 12:15 · **Campo 1: Atlantics – Norteños** · Campo 2: Phoenix – Mariners M
+- 13:30 salida
+
+Metido en la app (partidos y eventos) el 4 dic.

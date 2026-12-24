@@ -795,3 +795,74 @@ cuesta nada, y la misma función la usan la consola, la app del jugador y la dem
 
 **Alternativas descartadas:** reescribir la vista en SQL; mantener los puntos configurables por
 competición (FEFAPA no usa puntos).
+
+
+## [2026-11-22] — Scouting: quién ataca se marca a mano por drives
+
+**Decisión:** el equipo que ataca en cada jugada lo marca el entrenador en la página «Drives por partido» (solo la primera jugada de cada drive; las siguientes heredan). El resto del análisis (snaps, jugadores, zona u hombre) es automático.
+
+**Motivo:** se probaron cuatro reglas automáticas y ninguna es fiable: «el ataque está más pegado a la línea» falla cuando Towers defiende con 4 en línea; «el ataque forma detrás de hacia donde corren todos» falla en jugadas con pase hacia atrás; «el rusher corre hacia un jugador parado» confunde al QB con defensores de zona; «center agachado con QB detrás» falla porque el QB tapa al center. Marcar drives son 10-14 toques por partido.
+
+**Alternativas descartadas:** las cuatro reglas anteriores; grabar desde la banda (no es posible en ningún campo).
+
+
+## [2026-11-23] — Scouting: calibrar con los conos de cada vídeo y ver los rivales a ojo
+
+**Decisión:** (1) cada partido se calibra con los conos de su propio vídeo, sobre un fondo sin
+jugadores sacado con la mediana de fotogramas; nunca se deriva la calibración de otro partido.
+(2) Quién ataca lo revisa Claude a ojo en el fotograma del snap, sin que el entrenador tenga que
+marcar drives. (3) El scouting es para saber cómo juegan los rivales: si un vídeo no se puede
+medir (retransmisión con zoom y cortes), se mira a ojo jugada a jugada.
+
+**Motivo:** la calibración de Pumas, pasada a Oviedo por emparejamiento de imagen, fallaba
+15 yd en el fondo y torcía todas las formaciones (pendiente Y/X de 0,32; con los conos propios,
+-0,02). Lo de quién ataca: en el fotograma del snap sale claro en ~95 % de las jugadas y el
+entrenador no llegó a marcar los drives. Lo de verlos a ojo: lo pidió él ("mi objetivo no es
+tener datos, es saber cómo juegan").
+
+**Alternativas descartadas:** reutilizar la calibración de otro partido con el mismo encuadre;
+compensar el movimiento de cámara por jugada (en Cambre la cámara es fija); descartar los
+vídeos que no se pueden medir.
+
+## [2026-12-11] - Scouting: quién ataca con dos fotogramas y la serie de downs
+
+**Decisión:** quién ataca en cada jugada ya no se decide solo con el fotograma del snap. Se miran
+dos fotogramas (el snap y 1,5-2,5 s después) y se comprueba la serie: la posesión solo cambia
+tras TD y conversión, intercepción, 4.º down fallado o descanso. Las dudosas se le dicen al
+entrenador. Además, cada partido se entrega completo como el de Phoenix: página de marcado con
+editor de vídeo, página de capturas y plan en PDF.
+
+**Motivo:** en Norteños hubo varias jugadas mal asignadas (la 19 de «ataque» era defensa: tras un
+4.º down incompleto el balón era del rival). Con un solo fotograma, el equipo desplegado en
+defensa se confundía con una formación abierta. El entrenador pidió el paquete de Phoenix para
+todos los partidos.
+
+**Alternativas descartadas:** seguir con un fotograma y corregir a mano después; entregar el
+informe solo en texto.
+
+## [2026-12-19] - Scouting: todo el pipeline en cada partido y calibración con mosaico
+
+**Decisión:** cada revisión de partido hace el pipeline entero sin preguntar (snaps, lectura,
+seguimiento de jugadores, capturas, plan e informe), recogido en la skill `scouting-partido`.
+Con la cámara que gira, el campo se calibra sobre un mosaico de todos los snaps alineados a uno
+de referencia, y la dirección y la línea de cada jugada salen solas (`dir_los.py`, por mayoría
+en cada parte).
+
+**Motivo:** el entrenador no quiere que se le pregunte por cada paso. En una retransmisión
+ningún fotograma enseña todos los conos; en el mosaico se ven todos. Las formaciones medidas
+corrigieron el plan dibujado a ojo (juntas más pegadas, defensa más profunda, lados al revés).
+
+**Alternativas descartadas:** reutilizar la calibración de Ravens (mismo campo, otra cámara);
+marcar a mano dirección y línea en cada jugada; alinear las 65 jugadas a la vez en el
+detector (se quedaba sin memoria).
+
+## [2026-12-22] - Vídeo de la camiseta: escena 3D propia en vez de clips
+
+**Decisión:** el vídeo de presentación se genera entero en local (`videos/camiseta/`): tela simulada
+en Python y Node, escena en three.js, y montaje y sonido con ffmpeg. El cierre va dentro de la propia escena.
+
+**Motivo:** la camiseta tenía que ser lo más fiel posible a la real y solo se usan herramientas
+gratuitas. Con el diseño dibujado en `textura.py` se corrigen colores, franjas y números y se vuelve a generar.
+
+**Alternativas descartadas:** servicios de vídeo de pago; pegar al final el clip de cierre
+de otros Reels (el corte quedaba brusco).

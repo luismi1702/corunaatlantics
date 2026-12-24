@@ -36,3 +36,7 @@ redes/
 
 # Tipografias de terceros: su licencia puede no permitir redistribuirlas en un repo publico.
 equipacion/fuentes/
+
+# Scouting: analisis de partidos rivales (datos fuera del repo publico) y pesos de YOLO
+scouting/partidos/
+*.pt

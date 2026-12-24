@@ -30,7 +30,7 @@ Hashtag: #WeAreAtlantics · Mascota: Poseidón (teal, tridente dorado)
 - docs/pendiente.md — lo que tiene que hacer él a mano (Supabase, pruebas en el móvil)
 - docs/contacto-esn-coruna.md — textos de contacto con ESN y universidades
 - docs/liga-norte-reglas.md — reglas de clasificación, desempate y playoffs de la Liga Norte (FEFAPA) y cómo las aplica la app
-- docs/subvenciones-diputacion-2027.md — ayudas de la Diputación de A Coruña 2027: bases, requisitos y plan (solo encaja la FO103C)
+- docs/subvenciones-diputacion-2027.md — ayudas de la Diputación de A Coruña 2027: bases, requisitos y plan (se va a por la FO103A; borradores en docs/privado/fo103a/)
 - docs/colegios/ — sesiones de flag en colegios: plan, lista de centros, dossier PDF y correos
 - docs/privado/ — fuera de git (el repo es público y la web sirve docs/): cuentas con nombres e importes y listas con correos de personas. Nunca datos personales en docs/ fuera de esta carpeta
 - videos/GUION_REEL_HYPE.md — guión y flujo de montaje de Reels
@@ -38,6 +38,7 @@ Hashtag: #WeAreAtlantics · Mascota: Poseidón (teal, tridente dorado)
 - monograma/ – monograma AC entrelazado estilo varsity. Elegido: Graduate a una tinta, en definitivo/ (definitivo.py, formas cerradas para bordar/serigrafiar, teal y blanco). generar.py saca las pruebas de color en svg/ y png/ y hoja.html
 - playbook/ — playbook del club (generar.py saca el A4, la versión del móvil y app/js/playbook-datos.js; wristband.py y playsheet.py, las de ataque y defensa; wristband_grande.py, la de la muñequera de 17 × 12 cm); entrenos/ — hojas de entrenamiento para imprimir (fuera de git)
 - redes/ — plantillas y posts de Instagram (fuera de git); índice en redes/LEEME.md, guía de marca en redes/guia-marca/
+- scouting/ – análisis táctico de partidos desde vídeo (snaps, jugadores, zona u hombre); cómo usarlo y qué es fiable en scouting/LEEME.md. Los datos de cada partido van en scouting/partidos/ (fuera de git)
 
 ## Vídeos de fondo
 - storm.mp4 — fondo principal (autoplay), el único que carga la web
@@ -66,3 +67,9 @@ INSTALADA en el móvil, no en Safari. La app usa viewport-fit=cover y la barra de
 estado en translúcido, así que instalada se dibuja por debajo del reloj y de la isla
 dinámica; en Safari la barra la pinta el navegador y el fallo no se ve. Para eso están
 --safe-t y --safe-b.
+
+## Cuánto comprobar
+- Tras un cambio visual, míralo una vez en móvil y en escritorio, y arregla lo que falle. En algo grande, pide a un subagente nuevo que lo critique; dos rondas como máximo.
+- En un retoque de texto o de color no hace falta comprobar nada más.
+- Haz lo que se ha pedido. Si ves otras mejoras, apúntalas al final y no las toques.
+- En permisos (app/db/02_rls.sql) y datos personales, comprueba todo lo que haga falta.

@@ -73,3 +73,15 @@ Poseidón aparece en neón teal con chispazos (tridente y corona en oro), se rel
 fogonazo y rayos de luz, y debajo #WEAREATLANTICS se ilumina con una barra de carga.
 `--texto` cambia el texto de abajo. Idea sacada del intro de los Salamanca Falcons (oct. 2026).
 Primera versión: `output/2026-10-29_intro-logo_reel.mp4`.
+
+## Presentación de la camiseta (tormenta → rayo → bajo el agua)
+
+`camiseta/`: vídeo de 16 s hecho entero aquí (tela simulada, mar, rayo dorado y sonido). No lleva el clip del cierre
+oficial pegado: la cámara sale del agua y el segundo rayo descubre el escudo y #WEAREATLANTICS en la misma escena.
+Sale en `output/camiseta-local_reel.mp4`. Desde `videos/camiseta/`:
+
+    python malla.py; python textura.py 13; node simular.mjs   # patrón, dibujo (con el dorsal) y tela
+    python generar.py                                         # vídeo completo, ~30 s
+    python generar.py --prueba 2 5.4 8.3                      # solo esos segundos, en tmp/prueba.jpg
+
+El dibujo de la camiseta (colores, franjas, puños) está en `textura.py`. Artabro no sale en la publicación; con `--artabro` se dibuja en la espalda.
