@@ -41,7 +41,6 @@ Muchas gracias. Un saludo,
 Luis Miguel Pérez Olivares
 Presidente · Coruña Atlantics
 corunaatlantics.com · @corunaatlantics
-(dato personal retirado)
 ```
 
 ## Versión FP (CIFP)
@@ -83,7 +82,6 @@ Muchas gracias. Un saludo,
 Luis Miguel Pérez Olivares
 Presidente · Coruña Atlantics
 corunaatlantics.com · @corunaatlantics
-(dato personal retirado)
 ```
 
 ## Versión primaria (CEIP)
@@ -116,7 +114,6 @@ Muchas gracias. Un saludo,
 Luis Miguel Pérez Olivares
 Presidente · Coruña Atlantics
 corunaatlantics.com · @corunaatlantics
-(dato personal retirado)
 ```
 
 En el CEIP Curros Enríquez el correo va directo a sus dos profesores de Educación Física
