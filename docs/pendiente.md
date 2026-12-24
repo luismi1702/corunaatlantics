@@ -65,21 +65,20 @@ Las cuentas de la temporada, los Bizums recibidos y quién debe qué están en
 
 Cómo dar de alta a cada jugador en Clupik para la licencia FEFA: `inscribir-licencias-fefa.md`.
 
-- [x] (dato personal retirado)
+- [x] 8 jugadores inscritos en Clupik con la licencia FEFA Nacional Flag Senior (22 oct)
 - [x] 3 nov: pagadas a la FEFA 9 licencias Flag Senior (1.125 €) y enviado el justificante desde coruna.atlantics@
-- [x] (dato personal retirado)
+- [x] 13 nov: pagadas a FEFAPA 10 licencias (150 €) y enviado el justificante a secretaria@fefapa.es
 - [x] 20 nov: enviadas a secretaria@fefapa.es las autorizaciones de protección de datos y uso de imágenes de los 10 (dos PDF por jugador, firma con el nombre en letra Mr Dafoe con el ok de cada uno; copias en fefapa/envio-autorizaciones/). Esperar respuesta
-- [x] (dato personal retirado)
-- [x] (dato personal retirado)
-- [ ] (dato personal retirado)
+- [x] Un jugador nuevo inscrito en Clupik el 16/11 (licencia FEFA Nacional Flag Senior). Ya son 10 en la plantilla de la Liga Norte
+- [x] Su licencia FEFA, pagada (125 €, 16/11) y justificante enviado a administracion@fefa.es en el hilo "Pago de licencias Flag Senior", pidiendo que la validen antes del sábado 21
+- [ ] Esperar la validación de esa licencia (y su factura de la FEFA)
 - [x] Tres jugadores nuevos inscritos en Clupik (2, 4 y 5 dic), con las autorizaciones FEFAPA firmadas con su ok. Ya son 13 en la plantilla de la Liga Norte
 - [x] 5/12: pagadas sus tres licencias a la FEFA y a FEFAPA y enviados los justificantes. Apuntado en cuentas.md y en la app
 - [ ] Esperar la validación de esas tres licencias
 - [ ] Esperar a que la federación las valide (ahora están "en revisión") y ver cómo se pagan los 125 €
 - [ ] 2 nov: preguntado a administracion@fefa.es (desde coruna.atlantics@) si se paga por transferencia a la cuenta
       que dio Pascual en julio (en `docs/privado/cuentas.md`) o por Clupik, qué concepto, si vale pagar 8 ahora y la
-      (dato personal retirado)
-- [x] (dato personal retirado)
+      novena después, y si son 125 € por jugador. Esperar respuesta antes de pagar
 - [x] Luis inscrito también (22 oct): ya son 9 en Clupik
 
 ## Certificados para la Fundación Deporte Galego (17 oct)

@@ -120,5 +120,5 @@ corunaatlantics.com · @corunaatlantics
 ```
 
 En el CEIP Curros Enríquez el correo va directo a sus dos profesores de Educación Física
-(dato personal retirado)
-(dato personal retirado)
+(nombres en `docs/privado/`), con copia al centro.
+Ahí el saludo va con sus nombres y se quita la línea de "A la atención de".

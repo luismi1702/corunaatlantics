@@ -72,17 +72,14 @@ Cuatro pasos: Configuración (liga y equipo ya puestos) → Datos del participan
 
 ### Inscritos el 22 oct 2026 (licencia FEFA Nacional Flag Senior)
 
-(dato personal retirado)
-(dato personal retirado)
-(dato personal retirado)
-(dato personal retirado)
-(dato personal retirado)
+Ocho jugadores y Luis. Datos sacados del documento, más el email y el móvil de la app. Si la foto
+no es de carnet, recortarla (`foto-licencia.jpg`); si el documento está torcido, enderezarlo.
 
 Trucos del formulario: al buscar "Atlantic" en Club sale también "[DEV] Atlantic Devils";
 hay que buscar "Coru". Los desplegables fallan si se pulsan muy seguidos, así que hay
 que revisar la pantalla de Confirmación antes de darle.
 
-### (dato personal retirado)
+### 16 nov 2026: un jugador sin foto en la app
 
 Mismo formulario y misma licencia. No había subido foto a la app, así que la foto del perfil
 es un recorte de la del DNI (`foto-licencia.jpg`). Antes de crear el perfil, buscarlo por DNI en

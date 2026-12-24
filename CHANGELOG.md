@@ -259,19 +259,19 @@
 - **Resultados de la J1** subidos a la app a partir de las stories de asturiasfootball
 - **Reglas de clasificación y playoffs** de FEFAPA resumidas en `docs/liga-norte-reglas.md` (porcentaje de victorias, sin empates, incomparecencia 2-0, desempate del art. 34; formato de playoffs aún sin concretar)
 - **App:** la clasificación se calcula con las reglas de FEFAPA (`app/js/clasificacion.js`) en la consola, la app del jugador y la demo; campo "No se presentó" en el partido, no deja guardar empates y ya no pide puntos por victoria/empate. Migración `34_fefapa.sql` ejecutada en Supabase (columna `no_presentado` y borrada la vista `clasificacion`); publicado (commit 3e54f5c) y comprobado en la web
-- (dato personal retirado)
+- **Cuota en la app** puesta a 260 € en la temporada; estaba a 170
 - **Balón y bucal:** FEFAPA (arts. 13 y 25) y la IFAF 2023 (regla 1): cuero o Wilson Revo, nada sobre rayas; el bucal, si se lleva, de color visible y no blanco (los transparentes no valen)
 
 **Archivos modificados:** `app/js/clasificacion.js` (nuevo), `app/js/db.js`, `app/js/db-demo.js`, `app/js/vistas/competiciones.js`, `app/js/vistas/jug-equipo.js`, `app/sw.js`, `app/db/34_fefapa.sql` (nuevo), `app/db/00_instalar.sql`, `app/db/generar_instalador.py`, `playbook/wristband.py`, `playbook/wristband_grande.py`, `playbook/wristband*.pdf/html`, `docs/liga-norte-reglas.md` (nuevo), `docs/pendiente.md`, `docs/decisiones.md`, `CLAUDE.md`, `CHANGELOG.md`; fuera de git, `docs/privado/cuentas.md` y `redes/posts/resultado-21nov/`.
 
-**Pendiente:** (dato personal retirado)
+**Pendiente:** publicar el post del resultado y apuntarlo en `redes/LEEME.md`; confirmar una exención de cuota; preguntar a FEFAPA por las rayas del balón si hace falta.
 
 ## [2026-11-20] — Autorizaciones a FEFAPA, Game Day de Cambre y pedido de Nerion
 
 **Qué se hizo:**
-- (dato personal retirado)
+- **Autorizaciones FEFAPA** (protección de datos y uso de imagen) firmadas con el nombre de cada jugador (todos dieron el ok) en fuente manuscrita y enviadas a secretaria@fefapa.es: 9 jugadores + Luis
 - **Cartel de Game Day** del sáb 21 nov (Towers vs Atlantics, 14:30, Campo Dani Mallo): versión visitante con la cabeza de Poseidón difuminada de fondo, Towers primero por ser local. Texto A elegido
-- (dato personal retirado)
+- **Pedido de Nerion** llegado incompleto: faltan la camiseta UA y el Playcoach (club) y una cinta D3 y los guantes Vapor Jet 9.0
 - **Post de agradecimiento a Nerion** con la foto del material en el césped y el estilo de los Training Day; texto B elegido. Descartados el montaje de la caja sobre un campo dibujado y sobre césped generado
 - **Balón de cuero:** el reglamento de flag de FEFAPA (art. 13) obliga a cuero o Wilson Revo en senior, así que en el partido va el GD1
 - **App:** a un jugador nuevo le salió "No hay conexión con el servidor" al pedir el código. El auth de Supabase dio dos 555 lentos y luego respondió bien siempre; fallo puntual, pendiente de que lo reintente
@@ -303,16 +303,16 @@
 
 **Pendiente:** respuesta de David (dijo que lo miraría por la mañana, hora de China); plan B de camisetas para el sáb 21 en Cambre; respuesta del Concello (si no llega hacia el 1 dic, llamar al 981 189 800; el campo de la J3 hay que comunicarlo a la federación antes del 4 dic).
 
-## [2026-11-19] — (dato personal retirado)
+## [2026-11-19] — Factura de una licencia
 
 **Qué se hizo:**
-- (dato personal retirado)
+- **Factura FEFA n.º 2026-1000274** (19 nov, 125 €, "Licencia federativa Flag Senior"): licencia pagada el 16 nov. Sin cambio de dinero
 - PDF guardado en `docs/privado/facturas/`, apuntada en `cuentas.md` y etiquetada Competiciones/FEFA y archivada en Gmail (bandeja vacía)
 - Regla nueva: todas las facturas de la FEFA se procesan así sin preguntar. Para bajar el PDF desde Chrome hay que usar el botón Descargar del visor del adjunto (las descargas por JS no llegan a disco)
 
-(dato personal retirado)
+**Archivos modificados:** `CHANGELOG.md`; fuera de git, `docs/privado/cuentas.md` y `docs/privado/facturas/`.
 
-**Pendiente:** (dato personal retirado)
+**Pendiente:** cobrar lo que falta de una cuota; validación de la licencia en Clupik.
 
 ## [2026-11-18] — Factura de la licencia de club, post de la Liga Norte y póster retro
 
@@ -326,18 +326,18 @@
 
 **Pendiente:** publicar el post de la Liga Norte (las cuentas de Instagram de FEFAPA y de los equipos, por mirar); confirmar los colores de Norteños, MadBulls, Phoenix y Pumas; primer póster con la foto de un jugador nuestro.
 
-## [2026-11-16] — (dato personal retirado)
+## [2026-11-16] — Correo del club, licencia de un jugador nuevo y subvenciones de la Diputación
 
 **Qué se hizo:**
 - **Correo:** revisado y ordenado (etiquetas de colegios, factura de la FEFA en FEFA, bandeja vacía). Guardada la factura de las 9 licencias (1.125 €)
 - **J1:** el partido contra Towers es el sábado 21 a las 14:30 en el Dani Mallo; corregido en la app (estaba el domingo, sin hora)
-- (dato personal retirado)
+- **Jugador nuevo:** PDF de FEFAPA rellenos e inscrito en Clupik (FEFA Nacional Flag Senior). Licencia pagada (125 €), apuntada en `cuentas.md` y en la app, y justificante enviado a la FEFA
 - **Subvenciones de la Diputación 2027:** leídas las bases de FO103A/B/C, FO104 y D. La única realista es la FO103C (sin presupuesto mínimo); consulta enviada a deportes@dacoruna.gal sobre si la Liga Norte cuenta como nacional
 - **Estatutos y registro:** bajados del Drive y revisados (adaptados a la Ley 3/2012). La junta se cambió en 2021 (notificación de Notifica.gal); para confirmar, certificado PR946A
 
-(dato personal retirado)
+**Archivos modificados:** `docs/subvenciones-diputacion-2027.md` (nuevo), `docs/pendiente.md`, `docs/inscribir-licencias-fefa.md`, `CHANGELOG.md`, `docs/decisiones.md`; fuera de git, `docs/privado/cuentas.md`, `docs/privado/facturas/`, `docs/privado/club/`, `fefapa/`.
 
-**Pendiente:** (dato personal retirado)
+**Pendiente:** respuesta de la Diputación; socios (Luis); certificado del REDEGA y cuenta del club; validación de la licencia nueva.
 
 ## [2026-11-15] — Plantillas para los uniformes de College Football 27
 
@@ -363,19 +363,19 @@
 
 **Pendiente:** avisar a Cidade Vella por WhatsApp; decidir si se hace Submit del equipo en el Team Builder y qué cambios de uniforme se aplican.
 
-## [2026-11-13] — (dato personal retirado)
+## [2026-11-13] — Wheel y Drag en el playbook, un jugador nuevo y FEFAPA pagada
 
 **Qué se hizo:**
 - **Playbook:** añadidas Wheel y Drag; todas las jugadas pasan a dibujarse en su formación Derecha (la izquierda se juega en espejo). Regenerados el A4, la wristband, la playsheet, la versión del móvil (artifact republicado) y `app/js/playbook-datos.js`
-- (dato personal retirado)
+- **Jugador nuevo:** pago apuntado en la app y en `cuentas.md`; falta su documentación
 - **FEFA:** pidió los datos de facturación del club y se le contestó desde coruna.atlantics@
-- (dato personal retirado)
-- (dato personal retirado)
+- **FEFAPA:** pagadas desde la Revolut del club las 10 licencias de la Liga Norte (150 €). El justificante y la lista se enviaron a secretaria@fefapa.es, avisando de que una está pendiente de la aprobación de la FEFA
+- **Caja:** la misma cifra en la app y en `cuentas.md`
 - Los pylons se compraron en Net World Sports: 8 FORZA por 99,28 €, en preventa, y llegan después del 17 nov
 
 **Archivos modificados:** `playbook/` (generar.py, wristband.py y los HTML/PDF), `app/js/playbook-datos.js`, `docs/pendiente.md`, `CHANGELOG.md`; fuera de git, `docs/privado/cuentas.md`.
 
-**Pendiente:** (dato personal retirado)
+**Pendiente:** documentación del jugador nuevo; después, pagar su licencia FEFA (125 €) y cobrar lo que falta de su cuota.
 
 ## [2026-11-09] — Carrusel del Madrid Game y Cidade Vella a la semana siguiente
 
@@ -405,7 +405,7 @@
 ## [2026-11-05] — Cuentas, Gmail de colegios en subetiquetas y calendario de coles fijado
 
 **Qué se hizo:**
-- (dato personal retirado)
+- **Dinero:** pagos y gastos apuntados. Caja igual en la app y en `cuentas.md`
 - **Gmail del club:** la etiqueta Colegios se divide en Confirmados, Por cerrar, Más adelante y Sin respuesta; ningún hilo queda sin subetiqueta. Someso sale de Spam
 - **José Cornide** (Avda. Sardiñeira) confirma la semana del 18 de enero; falta saber qué día es la hora de 3º y 4º de 9:50
 - **Calendario de coles:** página privada fijada en claude.ai con solo los colegios confirmados, el próximo día resaltado y lo que queda por cerrar
@@ -420,7 +420,7 @@
 
 **Qué se hizo:**
 - **FEFA:** él pagó 9 licencias Flag Senior (9 × 125 = 1.125 €) a la cuenta que confirmó administracion@fefa.es. Le enviamos el justificante desde coruna.atlantics@. Aún no han contestado. Los 135 € de FEFAPA, más adelante
-- (dato personal retirado)
+- **Dinero:** pagos apuntados. Caja igual en la app y en `cuentas.md`
 - **Gmail del club:** filtro nuevo para que las alertas de la BDNS vayan a Subvenciones sin pasar por Recibidos. Ya ha funcionado con la de hoy, que no traía nada para el club. Correos de colegios etiquetados y bandeja vacía
 - **Colegios:** confirmados Cidade Vella (10 y 12 nov), Curros (24 y 25 nov), Murguía (26 y 27 nov), Vila de Rutis (30 nov, 1 y 3 dic) y María Barbeito (semana del 14 dic, falta mandarle el reparto)
 - **IES Pastoriza (Arteixo)** escribe por su cuenta: quieren flag con 2º de ESO, 5 grupos, en pista exterior
@@ -434,7 +434,7 @@
 **Qué se hizo:**
 - **Liga Norte:** llegó el calendario definitivo de FEFAPA. Las fechas no cambian; Mariners F–Ravens y Mariners M–Ravens pasan de la sede 2 a la nuestra, así que en casa (19-20 dic) hay 5 partidos y hacen falta dos campos. Corregido en la app (Supabase) y apuntado en `pendiente.md` con nuestros 9 partidos
 - En la J1 (Towers, 21-22 nov) nos toca llevar el material del campo 2 y un asistente con licencia
-- (dato personal retirado)
+- **FEFA:** encontrado el IBAN que dio el secretario general en julio; guardado en `docs/privado/cuentas.md`.
 - Enviado a administracion@fefa.es (desde coruna.atlantics@, sin rebote) un correo con tres preguntas antes de pagar: si es por transferencia a esa cuenta o por Clupik, el concepto y si se pueden pagar 8 ahora y la novena después, y si son 125 € por jugador
 - **Colegios:** Cidade Vella confirma el 10 y el 12 de noviembre; los demás, sin respuesta nueva. Apuntado en `respuestas.md` y `envios.csv`
 - **Gmail del club:** bandeja vacía; la alerta de subvenciones del 31 oct (Comité Olímpico, no sirve) etiquetada en Subvenciones
@@ -462,7 +462,7 @@
 - **Colegios:** fechas retrasadas una semana, un colegio por día y primero A Coruña y alrededor. Enviadas las respuestas a 9 centros (la primera sesión es el 10 nov en Cidade Vella) y después las de Curros y Murguía con sus horas. Vila de Rutis ya ha confirmado. Carral descartado por distancia; Sada y Bergondo, para más adelante
 - PNG del calendario en `docs/privado/colegios/calendario-colegios.png`
 - **Gmail del club:** bandeja vacía. Se crearon las etiquetas Subvenciones, Instalaciones y Jugadores. Las alertas de subvenciones que llegaron no servían
-- (dato personal retirado)
+- **Dinero:** pagos de varios jugadores apuntados. Caja igual en el banco, la app y `cuentas.md`
 - **Vídeo de Halloween** con el logo sonriendo: se hizo pero él lo dejó (`videos/halloween/`, sin subir a git). Se usa el post de imagen ya hecho
 
 **Archivos modificados:** `docs/pendiente.md`, `CHANGELOG.md`; fuera de git, `docs/privado/colegios/respuestas.md`, `docs/privado/cuentas.md`, `docs/privado/colegios/calendario-colegios.png`, `videos/halloween/`.
@@ -472,7 +472,7 @@
 ## [2026-10-29] — Respuestas de los colegios y calendario hasta enero
 
 **Qué se hizo:**
-- (dato personal retirado)
+- Revisados los correos de los colegios en coruna.atlantics@: ya son **13 centros interesados**. Desde el 23 se sumaron Manuel Murguía, Vila de Rutis, Vicente Otero (Carral), O Mosteirón (Sada), Liceo La Paz, CIFP Someso (llegó a Spam), María Barbeito y una profesora que no dice de qué centro es
 - Calendario de noviembre a enero, contando con que él tiene todas las mañanas libres: dos centros por semana, unas 90 sesiones en unas 30 mañanas. Sada y sus Contornos queda para el 3.er trimestre
 - **13 borradores de respuesta** en el Gmail del club, desde coruna.atlantics@ y con fechas y horas concretas. No se ha enviado ninguno. Al de Someso no se respondió desde Spam (Gmail avisa de un enlace): es un correo nuevo a la dirección de vicedirección
 - Registro de cada centro (contacto, grupos, horarios y el de EF de Carral sacado de su PDF) en `docs/privado/colegios/respuestas.md`
@@ -530,10 +530,10 @@
 
 **Pendiente:** confirmar que con cuenta de creador sale la canción de Kanye; añadir las @ de los rivales al post si las pasa.
 
-## [2026-10-25] — (dato personal retirado)
+## [2026-10-25] — Extra de un jugador, norma del dinero y skills probadas
 
 **Qué se hizo:**
-- (dato personal retirado)
+- **Cuentas:** corregido el reparto del segundo pago de Artabro en `cuentas.md` y en la app. Saldo igual en los dos sitios
 - **Norma nueva:** todo cambio de dinero se hace a la vez en `cuentas.md` y en la tesorería de la app (desde Chrome con `db.js`), sin dejárselo a él
 - **Skill replica** instalada (11 skills en `~/.claude/skills/`). Probada con reseñas de apps de clubes (Spond, TeamSnap…); no salió nada útil y se borró lo generado
 - Descartados el repo REA (no es una skill) y el scouting de rivales con IA
@@ -541,12 +541,12 @@
 
 **Archivos modificados:** `docs/privado/cuentas.md` (fuera de git), `CHANGELOG.md`.
 
-**Pendiente:** (dato personal retirado)
+**Pendiente:** cobrar los extras que faltan; ROJO; devoluciones de Nerion; licencias FEFAPA (135) y FEFA (1.125) antes del 15 nov.
 
 ## [2026-10-24] — Cuentas al día, bolsa y pylons comprados, pruebas de David
 
 **Qué se hizo:**
-- (dato personal retirado)
+- **Cuentas:** la bolsa de material (Under Armour 101 L, 35,99 €) y los pylons apuntados como gasto en la app. Caja igual que la app
 - **Pylons:** 8 FORZA en Net World Sports, 99,28 € con SAVE15; estaban agotados, así que es una reserva y llegan después del 17 nov
 - **Correo del club** ordenado con etiquetas y limpio; los filtros automáticos los crea él
 - **David:** mandó fotos de las pruebas de impresión, aprobadas; entra en producción el lunes 26 oct y desde ahí no se puede cambiar nada
@@ -600,7 +600,7 @@
 ## [2026-10-22] — Licencias FEFA en Clupik, convocatoria de usos del Concello y cuentas fuera del repo
 
 **Qué se hizo:**
-- (dato personal retirado)
+- **9 jugadores inscritos en Clupik** (Liga Norte de FEFAPA) con la licencia FEFA Nacional Flag Senior. Datos del DNI, más el email y el móvil de la app; quedan en revisión de la federación. Guía y trucos del formulario en `docs/inscribir-licencias-fefa.md`, con el manual de Clupik en PDF
 - **App:** corregidos el nombre y la fecha de nacimiento de un jugador según su DNI
 - **Convocatoria de usos de las IDM:** contacto del Servicio Municipal de Deportes (981 189 800), plazos de la 2026-27 y trámite de uso puntual, en `docs/usos-idm-concello.md`
 - **Privacidad:** el repo es público y la web sirve `docs/`, así que las cuentas con nombres e importes pasan de `pendiente.md` a `docs/privado/cuentas.md` (fuera de git). También quedan fuera de git `entrenos/` y `redes/`, como dice CLAUDE.md
@@ -622,7 +622,7 @@
 ## [2026-10-20] — Cuentas de la temporada, pedido a David, acuerdo con Nerion y wristband grande
 
 **Qué se hizo:**
-- (dato personal retirado)
+- **Cuentas rehechas:** gastos fijos ≈ 2.591 € (≈ 2.898 € con árbitros y 26 conjuntos), con las licencias FEFA con seguro (9 × 125) que faltaban. Ingresos ≈ 3.888 €: cuotas, patrocinios y 90 € más por jugador. Margen ≈ 990 €; los 90 € se cobran igual y lo que sobre ayuda a quien no pueda pagar. Decisión registrada (commit `bc1b93d`, sin push)
 - **Pantalón sin líneas a los lados** (norma de la liga): negro y blanco lisos con el tridente en oro delante, pernera izquierda. Simulación en castellano y en inglés con `equipacion/generar_pantalon.py`
 - **Pedido mandado a David** por Alibaba (21:01) con el PDF: 13 local + 13 visitante, los 10 de la plantilla (leídos de la vista `tallas_pedido`, ya ejecutada) y 3 de reserva sin nombre (1 M, 13 L, 85 XL). Se le pide confirmar 546 USD, bocetos, plazo y pago
 - **Acuerdo con Nerion:** el documento que mandaron es idéntico al del 15. Mensaje para Javier con lo que no se acepta: 5.a (imagen de los jugadores y "período razonable" tras terminar) y 2.d (buscarles compradores). Versiones reescritas en `docs/nerion/`, fuera de git
@@ -631,7 +631,7 @@
 
 **Archivos modificados:** `docs/decisiones.md`, `docs/pendiente.md`, `docs/proveedores-equipacion.md`, `.gitignore`, `CHANGELOG.md`, `playbook/wristband_grande.py`, `wristband-grande.html` y `.pdf` (nuevos). Fuera de git: `equipacion/generar_pantalon.py`, `pantalon-sin-lineas.pdf`, `shorts-no-side-lines.pdf` y sus PNG, `docs/nerion/`.
 
-**Pendiente:** revisar los bocetos nuevos de David, aprobarlos y pagar 546 USD el mismo día (llegada ≈ 11-18 nov); fecha del primer partido (creen que a finales de noviembre) al calendario; mandar a Javier el mensaje de 5.a y 2.d; pagar tu cuota y devolverte los 300 €; cobrar los 90 €, ROJO y Artabro; medir la ventana de la muñequera grande cuando llegue; `drop view tallas_pedido` tras el pedido.
+**Pendiente:** revisar los bocetos nuevos de David, aprobarlos y pagar 546 USD el mismo día (llegada ≈ 11-18 nov); fecha del primer partido (creen que a finales de noviembre) al calendario; mandar a Javier el mensaje de 5.a y 2.d; cobrar los 90 €, ROJO y Artabro; medir la ventana de la muñequera grande cuando llegue; `drop view tallas_pedido` tras el pedido.
 
 ## [2026-10-19] — Wristband a la medida de la muñequera y defensa subida
 
