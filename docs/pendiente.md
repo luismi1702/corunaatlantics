@@ -10,20 +10,36 @@ borra de aquí.
 
 - [x] David: pedido pagado el 23/10, 557 USD (≈ 516 €). Prometió recibirlo antes del 18 nov; por contrato, envío garantizado el 19 nov
 - [ ] David: dice que sale el 10-12 nov; si el 12 nov no ha dicho que está enviado, reclamárselo
-- [ ] Equipaciones: el 19/11 en España, CTT (008280004101970074223) aún sin recibirlo; se esperan el 23-24 nov, no para el sáb 21. Reclamado a David el 19/11; mirar su respuesta y llevar plan B de camisetas a Cambre
+- [ ] Equipaciones: el 19/11 en España, CTT (008280004101970074223) aún sin recibirlo; se esperan el 23-24 nov, no para el sáb 21. Reclamado a David el 19/11; mirar su respuesta y llevar plan B de camisetas a Cambre. 23/11: CTT Express ya no encuentra el número de seguimiento y Alibaba pide volver a iniciar sesión para leer a David
 - [ ] Primer partido: **sáb 21 nov vs CFA Cambre Towers, Campo Dani Mallo, 14:30** (hora puesta en Clupik el 16/11). Apuntarlo en el calendario y **avisar a David** (es antes del 25 nov); su chat de Alibaba está pendiente de revisar (hay que volver a iniciar sesión)
 - [ ] Nerion: firmar el acuerdo nuevo (21/10, se acepta tal cual). Antes, confirmar la junta en el Registro. Como la 5.a sigue cediendo "imagen", no mandarles fotos de jugadores sin su ok; los balones KS1 pedirlos como pedido de club (12 %, no 10 %). Después: anuncio en redes (2.f), logo en cartelería y streams (2.g), historia semanal (2.a) y un post cada 50 días (2.e)
-- [ ] (dato personal retirado)
+- [ ] Nerion: el pedido NA2026035 (pagado y cobrado) llegó el 20/11 incompleto. El 4/12 llegaron los guantes Vapor Jet 9.0, una cinta D3 negra y la camiseta UA negra. Solo falta el Playcoach (del club): preguntar a Nerion si vienen aparte o reclamarlos (reparto en `docs/privado/cuentas.md`)
 - [x] David: dirección y camiseta local extra incluidas en el pedido
 - [ ] NFL: los Dolphins contestaron el 27/10 y nos pasan con su Country Manager en España (hilo del correo del club); respondido el 27/10, esperar su contestación. Falta el formulario de NFL FLAG (2-3 semanas); LinkedIn a Rafa De Los Santos cuando quieras
 - [ ] Bolsa de material: medir la Under Armour por dentro y probar la cremallera con los pylons antes de comprar la plancha y cortar (medidas en `docs/bolsa-material.md`); medir y contar los conos altos
 - [ ] Muñequera grande: medir el plástico de la ventana por dentro; si no es 17 × 12 cm, cambiar `VENTANA` en `playbook/wristband_grande.py`
 - [ ] Con el pedido hecho: `drop view if exists tallas_pedido;`
-- [ ] Subvenciones de la Diputación 2027 (`docs/subvenciones-diputacion-2027.md`): socios (piden 25; de eso se ocupa Luis), elegir una sola. Plazos: FO103A y FO104 hasta el 18 dic; FO103B/C hasta el 2 feb
+- [ ] Subvención FO103A de la Diputación (`docs/subvenciones-diputacion-2027.md`, borradores en `docs/privado/fo103a/`): recoger altas con 5 € hasta 25-30 socios, probar SUBTEL con tu certificado, decir concello de fuera / nº socios y socias / colaboraciones, acuerdo de junta y certificado del secretario. Presentar antes del 15 dic (plazo 18 dic 14:00)
 - [x] 16/11: consulta enviada a deportes@dacoruna.gal (981 415 783) desde coruna.atlantics@: si la Liga Norte es FO103C o FO103B, qué federación certifica y si cabe el FO103A. Esperar respuesta
 - [ ] Solo si hace falta sacar el certificado digital de representante del club (FNMT) o alguien lo pide: certificado de entidade e representante del REDEGA por PR946A (tasa 3,21 €). Para la solicitud de la Diputación no se pide
 - [ ] Subvenciones: confirmar la segunda alerta de InfoSubvenciones (n.º 298650, la del Estado) con el enlace del correo que llegó a coruna.atlantics@. La de Galicia ya está activada
+- [ ] Scouting: leer los informes de `scouting/partidos/` (`informe-towers.md`, con 3 partidos, e `informe-nortenos-ravens.md`, con Norteños, Ravens y MadBulls a ojo) y ver los dos partidos de Norteños antes de la J2 (enlaces en el informe)
+- [ ] Scouting: confirmar con el acta o con quien lo viera los cambios de posesión del Towers–Oviedo en 2:02 y 13:09
+- [ ] J2 (12-13 dic): grabar con una cámara o un móvil fijo, en alto y con los conos a la vista, los partidos de los rivales (no solo el nuestro). Así el sistema los analiza solo
+- [x] Resultados de la J2 (13 dic) en la app, 14 dic: Atlantics 18-36 Phoenix, Atlantics 0-45 Norteños, Mariners M 40-20 Norteños, Phoenix 0-34 Mariners M
+- [ ] **Jue 7 ene: anuncio de Instagram** para captar jugadores (decidido el 17 dic). Igual que el de noviembre, que trajo a 3 personas: Reel de Training Day, 2 € al día durante 7 días, «Más mensajes», solo Instagram, público A Coruña. Pagarlo desde instagram.com en el ordenador (≈ 17 € con IVA; desde el iPhone fueron 24,31 por la comisión de Apple). A quien escriba, invitarle al entreno del martes 12 ene en el Campo 5. Tener el Reel subido uno o dos días antes
+- [ ] J3, Black Ravens (dom 20 dic): revisar el plan en PDF (`scouting/partidos/plan-ravens/plan-ravens.pdf`); «lo que hacemos» es propuesta, sobre todo las hojas 1 (pasarse al #12 de CB a CB) y 8 (zone to man en la conversión). Con el ok, pasar el plan nuevo a la página de capturas
+- [ ] Sacar el post de resultados de la J2
+- [ ] Contestar a Cirque du Soleil (OVO): enlace con descuento para socios (solo por canales cerrados) o tarifa de grupo de +10 personas
+- [ ] Licencias FEFAPA: el 22 dic es el último día para enviarlas y pagarlas antes de Navidad; se vuelven a validar desde el 13 ene
 - [ ] Redes: publicar el post de Halloween el 31/10 (`redes/posts/fechas/`) y el Reel con la portada genérica local (`redes/posts/reel-training-day-local/`); al publicarlos, decirlo para apuntarlo en `redes/LEEME.md`
+
+- [ ] Reel de la camiseta nueva: verlo entero con sonido, elegir el texto (`videos/output/camiseta-local_texto.txt`; recomendado el 1) y publicarlo. Fecha recomendada: domingo 27 de diciembre, sobre las 20:30
+- [ ] **IMPORTANTE, que no se pase: Día do Deporte na Rúa 2027** (Concello, Riazor; en 2026 fue el domingo 14 de junio, con más de 60 deportes y 82-90 clubes). Queremos puesto de flag. Preguntar cómo y hasta cuándo se apuntan los clubes en la misma llamada del campo de Elviña (Deportes, 981 189 800 · deportes@coruna.gal). Si en esa llamada no lo saben aún, volver a preguntar el 1 de febrero y el 1 de marzo de 2027, hasta tener la plaza confirmada. No hemos encontrado publicado el plazo para clubes (`docs/nocturnia-y-dia-del-deporte.md`)
+- [ ] Campo de Elviña: llamar a Deportes del Concello (981 189 800) y preguntar si podemos pedirlo para flag, para entrenos o para una jornada (`docs/convenio-udc.md`)
+- [ ] UDC: correo enviado el 22/12 a direccion.deportes@udc.gal. Si no contestan hacia el 11 de enero, insistir o llamar al 881 01 19 15
+- [ ] Nocturnia (ocio joven del Concello): correo enviado el 23/12 a nocturniacoruna@gmail.com desde coruna.atlantics@ para proponer una iniciación al flag. Si no contestan hacia el 11 de enero, volver a enviarlo igual (está en Enviados)
+- [ ] Nocturnia: desde mediados de febrero, mirar coruna.gal/nocturnia y @nocturniacoruna; en 2026 el plazo de propuestas fue del 23 de febrero al 8 de marzo. Antes, decidir quién da la sesión y cuánto cobrar, y contar cinturones y balones
 
 ## Flag en los colegios (22 oct)
 
@@ -56,6 +72,9 @@ Cómo dar de alta a cada jugador en Clupik para la licencia FEFA: `inscribir-lic
 - [x] (dato personal retirado)
 - [x] (dato personal retirado)
 - [ ] (dato personal retirado)
+- [x] Tres jugadores nuevos inscritos en Clupik (2, 4 y 5 dic), con las autorizaciones FEFAPA firmadas con su ok. Ya son 13 en la plantilla de la Liga Norte
+- [x] 5/12: pagadas sus tres licencias a la FEFA y a FEFAPA y enviados los justificantes. Apuntado en cuentas.md y en la app
+- [ ] Esperar la validación de esas tres licencias
 - [ ] Esperar a que la federación las valide (ahora están "en revisión") y ver cómo se pagan los 125 €
 - [ ] 2 nov: preguntado a administracion@fefa.es (desde coruna.atlantics@) si se paga por transferencia a la cuenta
       que dio Pascual en julio (en `docs/privado/cuentas.md`) o por Clupik, qué concepto, si vale pagar 8 ahora y la
@@ -179,7 +198,7 @@ domingo. Quien paga los árbitros de una sede es su organizador.
 
 **Calendario DEFINITIVO (correo de competiciones@ del 02/11):** mismas fechas que la propuesta. Nuestros 9 partidos:
 J1 Towers (21-22 nov): Towers–Atlantics, campo 2 · J2 Norteños (12-13 dic): Atlantics–Phoenix y Atlantics–Norteños ·
-J3 en casa (19-20 dic): Mariners F, Mariners M y Ravens, los tres en el campo 1 · J4 MadBulls (16-17 ene): MadBulls–Atlantics ·
+J3 en casa (19-20 dic): Mariners F, Mariners M y Ravens, los tres en el campo 1 · J4 MadBulls (16-17 ene): MadBulls–Atlantics, **sábado 16 ene por la mañana en el Díaz Vega (La Corredoria)**, pactado con MadBulls el 24 nov; hora pendiente de que la pasen (corregido en la app el 5 dic) ·
 J10 Bisons (10-11 abr): Atlantics–Bisons y Atlantics–Pumas. Cambio respecto a la propuesta: Mariners F–Ravens y
 Mariners M–Ravens pasan de la sede 2 a la nuestra (campo 2), así que en casa hay **5 partidos y hacen falta dos campos**.
 Corregido en la app el 02/11. El orden dentro de cada sede puede cambiar por el CTA.
@@ -188,8 +207,17 @@ asistente del marcador de downs, **con licencia de jugador o de staff**: en la J
 en nuestra sede, a Ravens.
 
 - [ ] J1 (21-22 nov): llevar el material del campo 2 y un asistente con licencia. El material no estará antes del 17 nov (pylons)
-- [ ] J3 en casa (19-20 dic): reservar dos campos para 5 partidos
+- [ ] **J3 CANCELADA (19 dic, FEFAPA, alerta por la borrasca Diane).** Avisada la FDG por correo el 19 dic. Falta: nueva fecha de FEFAPA, cambiarla en la app y volver a pedir el campo (y la exención) a la FDG
+- [x] J3 en casa (19-20 dic): reservar dos campos para 5 partidos
+  **Antes del domingo:** preguntar a FEFAPA cuánto serán los árbitros con dietas y viaje (pagamos 2 partidos, 180 € de arbitraje; factura en 4 días laborables); confirmar con Ravens que traen el material del campo 2 (pylons, conos, marcador, down marker, cámara y auxiliar con licencia); tener down marker, cámara y trípode y con qué marcar las líneas de los dos campos para las 11:30; comprobar en Clupik la hora de Mariners F
+  **17 dic: la FDG concede la exención, el campo sale gratis** (pedida el 14 dic; docs/pabellones-fdg.md). Sede y horas metidas en la app el 17 dic (los 5 partidos de la jornada, con su campo)
+  **14 dic, 14:46: la FDG aprobó la reserva del Campo de Rugbi de Acea da Má, dom 20 dic de 11:00 a 16:00 (reserva 5514/2050).** FEFAPA ya lo comunicó el 14 dic (campo 1: 12:00 Mariners F, 13:15 Mariners M, 14:30 Ravens, los tres contra nosotros; campo 2: 12:00 Mariners M–Ravens, 13:15 Mariners F–Ravens). Clupik aún pone Mariners F a las 12:30 en el Dani Mallo: revisarlo. Antes ponía:
+  **14 dic: solicitado el campo de fútbol de Acea da Má (Culleredo), dom 20 dic de 11:00 a 16:00, 136,25 €**,
+  con 5 vestuarios. Falta que la Fundación lo apruebe (contacto en docs/privado), avisar a FEFAPA del campo
+  y la hora, y aclarar el seguro de responsabilidad civil. Detalle en docs/pabellones-fdg.md.
   (pedido al Concello el 19/11 por Solicitude xeral, reg. n.º 93452; los entrenos, reg. n.º 93450. Si el ~1 dic no han contestado, llamar a Deportes 981 189 800. Detalle en docs/usos-idm-concello.md)
+  Comunicar el campo a la federación antes del 4 dic. Los entrenos ya están concedidos: Campo 5, martes de 22 a 24 h, desde el 12 ene (no dice qué instalación).
+- [ ] Falta la documentación de un jugador en la app para inscribirlo en la FEFA
 
 - [ ] **Antes del 18 oct, 23:59 — inscripción** del club y del equipo en el portal
       Clupik (no LEVERADE, según el presidente, 17 oct), con los justificantes de pago subidos.

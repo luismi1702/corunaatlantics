@@ -1,5 +1,256 @@
 # Changelog — Coruña Atlantics Web
 
+## [2026-12-23] — Correo a Nocturnia, Día do Deporte na Rúa y fecha del Reel de la camiseta
+
+**Qué se hizo:**
+- **Nocturnia** (ocio joven del Concello, 12-30 años): investigado cómo proponer una actividad y correo enviado desde coruna.atlantics@, con el ok de Luis, para una iniciación al flag
+- **Día do Deporte na Rúa 2027:** apuntado como importante; falta saber cómo y cuándo se apuntan los clubes
+- **Tres avisos programados** en Claude (móvil y correo, 9:00): 11 de enero, 1 de febrero y 1 de marzo
+- **Reel de la camiseta:** recomendado publicarlo el domingo 27 de diciembre sobre las 20:30, con el texto 1; Luis no lo ha confirmado
+
+**Archivos modificados:** `CHANGELOG.md`, `docs/nocturnia-y-dia-del-deporte.md` (nuevo), `docs/pendiente.md`
+
+**Pendiente:**
+- Llamar a Deportes (981 189 800) por el Día do Deporte y el campo de Elviña
+- Si Nocturnia y la UDC no contestan hacia el 11 de enero, reenviar los correos
+- Para la propuesta de Nocturnia: quién da la sesión, cuánto cobrar y cuántos cinturones y balones hay
+- Ver el Reel de la camiseta con sonido, elegir texto y publicarlo
+
+## [2026-12-22] — Vídeo de la camiseta nueva y correo a la UDC por el campo de Elviña
+
+**Qué se hizo:**
+- **Vídeo de la camiseta:** Reel de 16 s hecho entero en local (tormenta, rayo dorado y la camiseta en el agua). Tras las correcciones de Luis: sin Artabro, cierre dentro de la escena y números de las mangas rehechos
+- **Post de la camiseta:** cinco textos propuestos, guardados junto al vídeo
+- **Campo de la UDC:** investigado cómo usarlo. Es de la universidad, no de la Fundación Deporte Galego, y hay dos caminos: el convenio del Concello con la UDC o uno propio
+- **Correo enviado** a Deportes de la UDC desde coruna.atlantics@, con el ok de Luis, para pedir campo y una reunión en enero
+
+**Archivos modificados:** `CHANGELOG.md`, `docs/convenio-udc.md` (nuevo), `docs/pabellones-fdg.md`, `docs/decisiones.md`, `docs/pendiente.md`, `videos/camiseta/` (nuevo), `videos/README.md`, `videos/.gitignore`. En `videos/output/`: `camiseta-local_reel.mp4` y `camiseta-local_texto.txt`
+
+**Pendiente:**
+- Elegir el texto y publicar el Reel, después de verlo entero con sonido
+- Llamar a Deportes del Concello y seguir la respuesta de la UDC (detalle en `docs/pendiente.md`)
+
+## [2026-12-20] — J3 cancelada por la borrasca Diane y textos del post de ROJO
+
+**Qué se hizo:**
+- **Alerta por Diane:** consultados los avisos de AEMET (rojo costero hasta el dom 20 a las 15:59) y la suspensión de la Xunta del sábado; vigilancia cada 30 min, quitada al decidir
+- **J3 en casa cancelada por FEFAPA** por la alerta. Avisada la FDG en el hilo del 14 dic de que no vamos a Acea da Má (reserva 5514/2050). Salieron dos correos: el primero, cortado por Gmail, y se enviaron sin que Luis los viera (error mío)
+- **Post de ROJO:** pasada la imagen y propuestos 13 textos nuevos (fichaje, Poseidón, huddle…)
+
+**Archivos modificados:** `CHANGELOG.md`, `docs/pendiente.md`, `docs/pabellones-fdg.md`
+
+**Pendiente:**
+- Nueva fecha de la J3 (FEFAPA), cambiarla en la app y volver a pedir el campo a la FDG
+- Elegir el texto del post de ROJO y publicarlo (sigue faltando confirmar que el local está abierto)
+
+## [2026-12-19] — Scouting de Mariners F entero y en automático
+
+**Qué se hizo:**
+- **Mariners F analizado** (Madbulls–Mariners F, 22 feb 2026, Oviedo): 65 jugadas leídas, informe, página de capturas (artifact privado) y plan en PDF de 18 hojas
+- **Seguimiento con la cámara en movimiento sin marcar nada:** mosaico de los snaps para ver todos los conos, calibración sobre el mosaico y dos scripts nuevos (`dir_los.py`, dirección y línea de scrimmage; `formaciones.py`, formaciones medidas en el snap)
+- **Plan redibujado con lo medido:** las juntas, a 1-2 yd del center (dos a su izquierda y una a su derecha) y la #16 a 4 yd; la defensa espera a 4-7 yd. Los pases, punteados y con balón (antes parecía que corría la QB)
+- **Skill `scouting-partido`:** el pipeline completo, con el seguimiento, se hace en cada partido sin preguntar
+- `detectar_movil.py` reutiliza las alineaciones guardadas y se puede relanzar (antes se quedaba sin memoria)
+- Otras cosas: tacos de plástico en Decathlon Ferrol para recoger, cuidado del balón de cuero y suspensión del deporte federado el sábado 19 por la borrasca Diane
+
+**Archivos modificados:** `CHANGELOG.md`, `docs/decisiones.md`. Fuera de git: `.claude/skills/scouting-partido/SKILL.md`, `scouting/LEEME.md`, `scouting/detectar_movil.py`, `scouting/dir_los.py`, `scouting/formaciones.py`, `scouting/partidos/madbulls-marinersf/`, `capturas-marinersf/`, `plan-marinersf/`, `informe-marinersf.md`
+
+**Pendiente:**
+- Que Luis revise el plan de Mariners F y las jugadas dudosas; mirar si la suspensión por Diane se alarga al domingo 20 (J3 en casa)
+
+## [2026-12-17] — Cuentas al día, J3 en casa y Game Week
+
+**Qué se hizo:**
+- **Cuentas:** gastos de la jornada y aportación de ROJO apuntados, y un pago duplicado borrado en la app. Caja igual en los dos sitios (detalle en `docs/privado/cuentas.md`)
+- **J3:** la FDG concede la exención y el campo sale gratis. Revisado quién paga y monta qué: árbitros de 2 partidos (180 € más dietas y viaje sin confirmar); nosotros marcamos los dos campos y Ravens trae el material del campo 2
+- **App:** hora y campo de los 5 partidos de la J3
+- **Redes:** Game Week y Game Day de la J3 en azul noche con la cabeza de Poseidón (a color o de fondo), con sus textos
+- **Anuncio de Instagram:** el de noviembre trajo 3 personas; se repite igual el 7 de enero
+
+**Archivos modificados:** `CHANGELOG.md`, `docs/pendiente.md`, `docs/pabellones-fdg.md`. Fuera de git: `docs/privado/cuentas.md`, `redes/LEEME.md`, `redes/posts/game-week-20dic/`, `redes/posts/game-day-20dic/`, `redes/plantillas/_editables/game-week-20dic_*.html` y `game-day-20dic_*.html`
+
+**Pendiente:**
+- Preguntar a FEFAPA el importe total de árbitros, escribir a Ravens por el material del campo 2 y comprobar en Clupik la hora de Mariners F
+
+## [2026-12-14] — Informe de Black Ravens, campo para la J3 y resultados de la J2
+
+**Qué se hizo:**
+- **Ravens analizado entero** (Norteños 40-7, 25 ene 2026): 68 jugadas a ojo, cruzadas con las marcas de Luis y el marcador. Corrige el informe anterior: juegan en zona, no al hombre, y había 6 jugadas mal leídas
+- **Página de capturas de Ravens** (artifact privado) y 12 clips enviados
+- **Plan contra Ravens en PDF** (31 hojas, formato Phoenix): 8 situaciones, capturas con círculos y 12 jugadas nuestras. Resumen en texto, con tabla por down, en `informe-j3.md`
+- **J3 en casa, dom 20 dic:** solicitado el campo de fútbol de Acea da Má (11:00-16:00, 136,25 €) y pedida la exención a la FDG
+- **Resultados de la J2** metidos en la app
+
+**Archivos modificados:** `CHANGELOG.md`, `docs/pendiente.md`, `docs/pabellones-fdg.md`. Fuera de git: `scouting/partidos/plan-ravens/`, `capturas-ravens/`, `clips-ravens/`, `informe-j3.md`, `informe-nortenos-ravens.md`
+
+**Pendiente:**
+- Que Luis revise las defensas propuestas (sobre todo hojas 1 y 8) y llevar el plan nuevo a la página de capturas
+- Respuesta de la FDG: después, apuntar el gasto, la sede y las horas
+
+## [2026-12-13] — Clips para la J2 y Game Day de Gijón
+
+**Qué se hizo:**
+- **Clips pasados al móvil:** 14 de Norteños (8 de su ataque y 6 de su defensa, los de la página de capturas) y los 22 de nuestra J1 que Luis marcó con «Quiero el clip» (4 de ataque y 18 de defensa). Los de Norteños quedan en su carpeta, con minuto, down y resultado en el nombre
+- **PNG de Game Day de la J2:** plantilla tridente visitante adaptada a dos rivales, con los escudos y las horas de Phoenix (11:00) y Norteños (12:15), y tres textos para el post
+
+**Archivos modificados:** `CHANGELOG.md`, `docs/pendiente.md`. Fuera de git: `scouting/partidos/clips-nortenos/`, `redes/posts/game-day-13dic/`, `redes/plantillas/_editables/game-day-13dic_tridente-visitante.html`, `redes/LEEME.md`
+
+**Pendiente:**
+- Después de la J2: meter los dos resultados en la app y sacar el post de resultados
+
+## [2026-12-11] — Norteños analizado como Phoenix y norma para todos los partidos
+
+**Qué se hizo:**
+- **Errores de quién ataca en Norteños** (p. ej. la jugada 19 era defensa): se decidía con un solo fotograma. Ahora se miran dos (snap y 1,5-2,5 s después) y se comprueba la serie de downs
+- **Norma nueva:** todos los partidos se analizan como el de Phoenix (página de marcado con editor de vídeo en cada jugada, página de capturas y plan en PDF) sin esperar a que lo pida. Escrita en `scouting/LEEME.md`
+- **`marcar.py`:** dos tipos de flag (del ataque se repite el down; de la defensa se avanzan yardas) y el editor de vídeo va por defecto, con el nombre del equipo en lo que se descarga
+- **Informe de Norteños** a partir de las marcas de Luis (28 jugadas de ataque y 21 de defensa) en `informe-j2.md`: cómo atacan, cómo defienden y la propuesta de plan
+- **Página de capturas de Norteños** (artifact privado): 14 tarjetas con el snap, 2,5 s después y el clip, más «El plan» con las 10 jugadas del playbook
+- **Plan contra Norteños en PDF** (26 hojas, mismo formato que el de Phoenix): 6 situaciones de cómo defenderles y 5 hojas de cómo atacarles, con sus hojas «en el vídeo»
+
+**Archivos modificados:** `CHANGELOG.md`, `docs/decisiones.md`. Fuera de git: `scouting/marcar.py`, `scouting/editor_en_pagina.html`, `scouting/LEEME.md`, `scouting/partidos/informe-j2.md`, `scouting/partidos/capturas-nortenos/`, `scouting/partidos/plan-nortenos/`
+
+**Pendiente:**
+- Que Luis revise el plan de Norteños (lo que hacemos y las jugadas son propuesta)
+- Si quiere las capturas dibujadas como en Phoenix: abrirle la pizarra y rehacer el PDF
+
+## [2026-12-10] — Revisión de la J1 contra Towers y clips de Phoenix ordenados
+
+**Qué se hizo:**
+- **Página «Atlantics–Towers: qué mejorar»** (artifact privado): botón «Quiero el clip»; quitadas las falsas jugadas; la dudosa del 21:51 pasa a defensa
+- **Snaps antes del 22:21 revisados a ojo con zoom**, porque ahí el vídeo está montado con dos cámaras y la detección automática falla. Son 12 reales, todos los clips van como los de Phoenix (1 s antes del snap, 8 s) y quedan 33 de ataque y 34 de defensa
+- **Clips de Phoenix:** se le habían pasado los 25 del informe en vez de los 29 que marcó. Se rehízo con los suyos (13 de ataque y 16 de defensa), numerados en el orden del informe y con los que no salen en él al final, en OneDrive y en el móvil
+- Regla de idioma (siempre en castellano) en el CLAUDE.md global
+
+**Archivos modificados:** `CHANGELOG.md`. Fuera de git: `scouting/partidos/atlantics-j1/` (index.tpl.html, lista.txt, clips/, snaps/), OneDrive `VIDEOS IPAD - Phoenix/`
+
+**Pendiente:**
+- Leer las marcas de Luis en la J1 (db «j1») y sacar qué mejorar
+- Análisis de Norteños
+
+## [2026-12-09] — Reel del entreno y plan de partido contra Oviedo Phoenix
+
+**Qué se hizo:**
+- **Reel del entreno del 9 dic:** se usó la portada especial de Training Day. Hubo seis textos para el post. Luis lo subió
+- **Phoenix:** se analizaron las marcas de Luis en los 76 vídeos (35 de ataque y 41 de defensa) con los downs recalculados. Se extrajeron sus 29 clips con estrella y las conclusiones van en `informe-j2.md`
+- **Página privada de capturas:** formaciones de Phoenix en el snap y 2,5 s después, con clip y notas
+- **Plan para el equipo** (`scouting/partidos/plan-phoenix/`): 13 hojas A4 en PNG para WhatsApp y en PDF para imprimir
+  - 8 hojas de cómo defenderles, situación a situación, con la defensa que dictó Luis (siempre en zona, CBs cerrando el medio en 1.º y 2.º down)
+  - 5 hojas de cómo atacarles: su defensa base y las 13 jugadas del playbook que eligió Luis
+- **Vocabulario de defensa** fijado para las hojas: CS/CW, SS/SW (sustituyen a J/S) y R; «cerrados» = cerrando el medio
+
+**Archivos modificados:** `CHANGELOG.md`. Fuera de git: `scouting/partidos/informe-j2.md`, `scouting/partidos/plan-phoenix/` (generar.py, png/, plan-phoenix.pdf), `scouting/partidos/capturas-phoenix/`, `scouting/partidos/clips-phoenix/`, `redes/posts/reel-training-day-9dic/`, `redes/LEEME.md`
+
+**Pendiente:**
+- Norteños (J2, 12:15): preparar hojas como las de Phoenix el 11 dic
+- Phoenix: Luis revisa las hojas de ataque (si «su lado izquierdo» es la izquierda de nuestro ataque) y las dudas de las situaciones 2 y 5; practicar zone to man contra bunch
+- Grabar el domingo Mariners M–Norteños y Phoenix–Mariners M
+
+## [2026-12-05] — Un jugador nuevo inscrito, licencias pagadas, caja cuadrada y J4 corregida
+
+**Qué se hizo:**
+- **Jugador nuevo inscrito en Clupik** (licencia FEFA Nacional Flag Senior, foto recortada) y pagos de tres jugadores apuntados
+- **Autorizaciones FEFAPA** de dos jugadores firmadas con su ok; `firmar_fefapa.py` ahora elige jugador por argumento
+- **Tres licencias pagadas** a la FEFA y a FEFAPA; justificantes guardados y enviados a las dos federaciones con las autorizaciones
+- **Caja cuadrada con el extracto del banco**, igual en la app y en cuentas.md
+- **J4 MadBulls corregida en la app:** sábado 16 ene por la mañana en el Díaz Vega (La Corredoria), como se pactó el 24 nov; el resto de fechas revisadas y bien
+- Quitado el recordatorio de Nerion (Luis ya les escribió)
+
+**Archivos modificados:** `CHANGELOG.md`, `docs/inscribir-licencias-fefa.md`, `docs/pendiente.md`. Fuera de git: `docs/privado/cuentas.md`, `docs/privado/facturas/`, `fefapa/`
+
+**Pendiente:**
+- Cobrar las cuotas que faltan; esperar la validación de las tres licencias y la hora de la J4
+
+## [2026-12-04] — Licencia con pasaporte, Atlantics Wrapped y horario de la J2
+
+**Qué se hizo:**
+- **Pasaporte en FEFAPA:** el reglamento admite el pasaporte en la revisión del partido (art. 27) y remite a la FEFA para los extranjeros (art. 6); en Clupik, el formulario de perfil [FEFA] Extranjero acepta pasaporte y pide permiso de residencia
+- **Primer jugador inscrito con el formulario Extranjero** en Clupik (licencia FEFA Nacional Flag Senior)
+- **Atlantics Wrapped:** carrusel de 8 slides para Instagram con datos de entrenos inventados a propósito, RAIMAN 66 como el más fiel, recortado con rembg, y el top de «¡Flag!», «¡Lado fuerte derecha!», «¡Trips!» y «¡En dos, en dos!»
+- **J2 (13 dic, Gijón):** horario metido en la app (11:00 contra Phoenix en el campo 2, 12:15 contra Norteños en el campo 1) y en `liga-norte-sedes.md`
+- **Correo del club ordenado:** J2 y acreditaciones a FEFAPA, Campo 5 a Instalaciones (martes 22-24 desde el 12 ene), Esclavas a Colegios/Por cerrar, Cirque du Soleil a Patrocinadores
+- **Respondidos** Colegio Esclavas (con el dossier; colegios siguen en pausa) y Cirque du Soleil (promoción para socios de OVO)
+- **Pedido de Nerion:** el 4 dic llegaron los guantes Vapor Jet 9.0, una cinta D3 negra y la camiseta UA negra; solo falta el Playcoach del club
+
+**Archivos modificados:** `CHANGELOG.md`, `docs/inscribir-licencias-fefa.md`, `docs/liga-norte-sedes.md`, `docs/pendiente.md`. Fuera de git: `docs/privado/cuentas.md`, `fefapa/`, `docs/privado/colegios/respuestas.md`, `redes/LEEME.md`, `redes/posts/wrapped/`, `redes/plantillas/_editables/` (generar_wrapped.py, wrapped_0*.html, foto-partido-raiman-66.jpg, jugador-raiman-66.png)
+
+**Pendiente:**
+- Pagar la licencia del jugador nuevo y mandar sus autorizaciones a FEFAPA
+- Publicar el Wrapped (sin publicar) y esperar la respuesta de Cirque du Soleil
+- Escribir a Nerion por el Playcoach (lo hace Luis el 5 dic)
+
+## [2026-12-03] — Fotos de partido para redes y Training Day de la piña
+
+**Qué se hizo:**
+- **Fotos de partido** (7, de la Liga Norte) revisadas: valen la piña de PARDO 5, la piña de RAIMAN y LUISMI, el 5 de pie y la carrera; descartadas las otras tres (rivales, vallas de anunciantes, jugador pequeño)
+- **Pruebas con foto** en `redes/plantillas/pruebafoto/`: Game Day con cada piña (azul noche y Riverwalk teal), MVP con el 5 recortado con rembg y portada de Reel con la carrera. Rival, fecha y campo de relleno
+- **Borradas por baja calidad** las fotos de entreno muralla, recepción y atardecer, con sus plantillas y su sitio en el catálogo
+- **Training Day del 3 dic:** la piña de PARDO en semitono teal, en local, con tres opciones de texto en `redes/posts/training-day-pina/`
+
+**Archivos modificados:** `CHANGELOG.md`. Fuera de git: `redes/LEEME.md`, `redes/plantillas/CATALOGO.png`, `redes/plantillas/_editables/` (catalogo.py, pruebafoto_*.html, training-day_foto-pina-local.html, foto-partido-*.jpg, jugador-pardo-pie.png, foto-training-pina.png), `redes/plantillas/pruebafoto/`, `redes/posts/training-day-pina/`
+
+**Pendiente:**
+- Luis elige cuáles de las pruebas con foto se quedan y en qué colores; pasarlas a sus carpetas definitivas.
+- Para el próximo Game Day, usar la piña de RAIMAN y LUISMI con los datos reales del partido y el escudo del rival.
+- No queda ninguna foto de entreno sin usar: hacen falta fotos nuevas de un entreno.
+
+## [2026-12-02] — Correo del club y alta de un jugador en la FEFA
+
+**Qué se hizo:**
+- **Correo del club** revisado (sin tocar nada): el Concello da el Campo 5 los martes de 22 a 24 h desde el 12 ene (no dice qué instalación; preguntar en Deportes, 981 189 800, solicitud 93450), una propuesta de colaboración de Cirque du Soleil OVO sin contestar, las normas de acreditación de FEFAPA y los vídeos de la J1 de Towers
+- **Jugador nuevo inscrito en Clupik** (licencia FEFA Nacional Flag Senior, en revisión): son 11 en la plantilla de la Liga Norte
+- **Autorizaciones FEFAPA firmadas** con el ok del jugador y `fefapa/firmar_fefapa.py` (nuevo, fuera de git), con la firma en Segoe Script Bold, porque Mr Dafoe ya no está
+
+**Archivos modificados:** `docs/inscribir-licencias-fefa.md`, `docs/pendiente.md`, `CHANGELOG.md`. Fuera de git: `fefapa/`
+
+**Pendiente:**
+- Luis paga los 140 € (125 FEFA + 15 FEFAPA).
+- Con el justificante, sin volver a preguntar: apuntarlo en cuentas.md y en la app, contestar a la FEFA en «Pago de licencias Flag Senior» y mandar a secretaria@fefapa.es el justificante con las dos autorizaciones.
+- Comunicar el campo de la J3 antes del 4 dic.
+- Falta la documentación de un jugador en la app.
+
+## [2026-11-26] — Subvención FO103A, correo del club y posts
+
+**Qué se hizo:**
+- **Correo del club:** aceptado jugar el sábado por la mañana (Madbulls, 16 ene); el resto de correos, etiquetados y archivados (bandeja vacía)
+- **Subvención de la Diputación:** la Diputación descartó la FO103C/B y se va a por la **FO103A**. Bases leídas al detalle (solo valen gastos de 2027, se cobra en un único pago al justificar, mínimo el 50 %) y plan en 5 pasos en `docs/subvenciones-diputacion-2027.md`
+- **Borradores FO103A** en `docs/privado/fo103a/`: presupuesto de 5.000 € (se piden 4.000 €, mínimo a gastar 2.500 €), memoria en gallego «Flag para todos 2027» con huecos y hoja de alta de socio (dos por A4, en PDF)
+- **Redes:** Training Day y portada de Reel reutilizados; post nuevo de **Thanksgiving** (estilo del de Halloween, frase «al que recoge los conos, el doble») con su texto; pasado a Luis con el caption el mismo 26 nov para publicarlo
+
+**Archivos modificados:** `docs/subvenciones-diputacion-2027.md`, `docs/pendiente.md`, `CLAUDE.md` (línea de subvenciones), `CHANGELOG.md`; fuera de git, `docs/privado/fo103a/` (presupuesto.md, memoria.md, alta-socio.html/.pdf), `redes/posts/fechas/thanksgiving.png/.txt`, `redes/plantillas/_editables/fecha_thanksgiving.html`, `redes/posts/training-day-qb2/`, `redes/posts/reel-training-day-receptor/`, `redes/LEEME.md`
+
+**Pendiente:** recoger altas firmadas con 5 € hasta 25-30 socios; probar SUBTEL con el certificado de Luis; decidir el concello de fuera, nº de socios y socias y colaboraciones para rellenar la memoria; acuerdo de junta y certificado del secretario; presentar antes del 15 dic (plazo 18 dic); pedir precio del seguro para no federados; publicar hoy (26 nov) el post de Thanksgiving y marcarlo como publicado en `redes/LEEME.md`
+
+## [2026-11-23] — Scouting: Towers con tres partidos y cómo juegan Norteños, Ravens y MadBulls
+
+**Qué se hizo:**
+- **Quién ataca** revisado a ojo snap a snap en el fotograma del snap (ataca quien tiene al center y al QB juntos) en Towers–Atlantics (54 jugadas; las propuestas de ayer fallaban en varios drives) y en el nuevo **Towers–Oviedo Phoenix** (81 snaps, 76 jugadas). Marcas corregidas en la página «Drives por partido»
+- **Calibración corregida:** la de Pumas (y la de Oviedo, derivada de ella) fallaba 15 yd en el fondo del campo. Ahora sale de los conos de cada vídeo sobre un fondo sin jugadores (mediana de fotogramas), con menos de 0,15 yd de error; Pumas y Oviedo rehechos
+- **`informe.py`** (nuevo): tendencias por equipo (formación, rutas, hombre/zona). El ataque solo cuenta jugadas con los cinco atacantes vistos. `cobertura.py` acepta los nombres de los equipos y `jugada2.py` tiene `COLOR=naranja` para rivales de naranja (y quita a los árbitros)
+- **Informe de Towers** (3 partidos): zona en 57 de 73 jugadas a ~7,5 yd, 2x1 en 21 de 25 jugadas completas y rutas en vertical o hacia dentro (74-81 %)
+- **`mov_cam.py`** (nuevo): detecta snaps en vídeos grabados a mano descontando el movimiento de la cámara (11 de 12 bien). La semifinal Towers–Norteños 2026 no se puede revisar (lejos, a contraluz y con el banquillo delante)
+- **Norteños, Ravens y MadBulls vistos a ojo** en dos retransmisiones de los MadBulls (ene 2026): Norteños juega al hombre con rusher (#10/#41) y su QB de local es el #15; Ravens al hombre con margen, QB #7; MadBulls con rusher #47. Norteños va de azul marino en casa y de blanco fuera (primero lo dije al revés y lo corrigió él)
+- Revisados el correo del club (FEFAPA dio las gracias por las autorizaciones) y el envío de las equipaciones (CTT ya no encuentra el número; Alibaba pide volver a iniciar sesión)
+
+**Archivos modificados:** `scouting/informe.py` y `scouting/mov_cam.py` (nuevos), `scouting/cobertura.py`, `scouting/jugada2.py`, `scouting/LEEME.md`, `docs/pendiente.md`, `docs/decisiones.md`, `CHANGELOG.md`; fuera de git, `scouting/partidos/` (towers-oviedo, nortenos-ravens-2026, madbulls-nortenos-2026, informe-towers.md, informe-nortenos-ravens.md)
+
+**Pendiente:** confirmar las posesiones de Towers–Oviedo en 2:02 y 13:09; entrar en Alibaba para leer a David sobre las equipaciones; mirar el ataque de MadBulls para la J4; grabar con cámara fija y en alto los partidos de los rivales en la J2
+
+## [2026-11-22] — Scouting de partidos desde vídeo (Towers–Atlantics y Towers–Pumas)
+
+**Qué se hizo:**
+- **Sistema de scouting desde vídeo** en `scouting/`: campo calibrado con los conos (25 × 70 yd), barrido de snaps por movimiento (partido entero en ~2 min), seguimiento de los 10 jugadores con YOLO y análisis por jugada. Paso a paso y tabla de fiabilidad en `scouting/LEEME.md`
+- **Towers–Atlantics:** 54 jugadas analizadas desde el min 22 (antes la cámara se movía). Colores: Towers azul, Atlantics blanco
+- **Towers–Pumas:** 64 jugadas analizadas; quién ataca decidido a mano en 51
+- **Zona u hombre:** las medidas que las separan salen del Towers–Pumas (Pumas al hombre, Towers en zona). Acierta el 80 % allí y 8 de 10 etiquetas del entrenador en el de los Atlantics
+- **Páginas en claude.ai:** calibración de 12 jugadas (rutas, cobertura y receptor marcados por el entrenador) y «Drives por partido» para marcar qué equipo ataca, ya con propuestas cargadas
+- **Lo que no funciona todavía:** decidir solo qué equipo ataca (cuatro reglas probadas), quién atrapa y el nombre exacto de la ruta (11 de 29; la familia, 20 de 29)
+
+**Archivos modificados:** `scouting/` (nuevo), `.gitignore` (datos de partidos y pesos de YOLO fuera del repo), `CLAUDE.md` (línea de scouting/)
+
+**Pendiente:** revisar las marcas de la página de drives (sobre todo Towers–Atlantics), aplicarlas y sacar el informe de tendencias por equipo
+
+
 ## [2026-11-21] — Wristband sin carátula, J1 de la Liga Norte y clasificación FEFAPA en la app
 
 **Qué se hizo:**

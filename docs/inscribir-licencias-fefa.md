@@ -54,6 +54,22 @@ Cuatro pasos: Configuración (liga y equipo ya puestos) → Datos del participan
 - La licencia FEFAPA pedía además los PDF de protección de datos y uso de imágenes, y deja
   subir un justificante de pago. Los tenemos en `fefapa/identidad/<jugador>/`.
 
+### Jugadores con pasaporte (formularios mirados el 4 dic 2026, sin guardar nada)
+
+- **[FEFA] Nacional**: tipo de documento DNI, Documento de identidad, NIE o **Pasaporte**.
+  Pide además la caducidad del documento.
+- **[FEFA] Extranjero**: tipo de documento Documento de identidad, NIE o **Pasaporte** (no
+  sale DNI). Obligatorios: foto, nombre, apellidos, email, tipo y número de documento, sexo,
+  fecha de nacimiento, nacionalidad, **Permiso de residencia** (archivo) y **Validez del
+  permiso de residencia**. Opcionales: frontal del documento y teléfono. No pide caducidad.
+- Reglamento de Flag 2026-27 de FEFAPA: el art. 6 remite a la FEFA para los extranjeros y el
+  art. 27 admite DNI, NIE, pasaporte o carnet de conducir en la revisión del partido si la
+  licencia no ha llegado.
+- Extranjero con residencia concedida y la tarjeta todavía sin llegar: formulario
+  **Extranjero**, tipo **Pasaporte** con el número del pasaporte. En "Permiso de residencia"
+  va la resolución o el resguardo de la residencia, y en "Validez", su fecha de fin. Cuando
+  llegue la tarjeta, se puede cambiar el documento del perfil al NIE.
+
 ### Inscritos el 22 oct 2026 (licencia FEFA Nacional Flag Senior)
 
 (dato personal retirado)
@@ -71,6 +87,17 @@ que revisar la pantalla de Confirmación antes de darle.
 Mismo formulario y misma licencia. No había subido foto a la app, así que la foto del perfil
 es un recorte de la del DNI (`foto-licencia.jpg`). Antes de crear el perfil, buscarlo por DNI en
 "Seleccionar perfil existente": si no sale, "Crear perfil nuevo".
+
+### Altas de diciembre de 2026
+
+Tres jugadores más con la misma licencia (FEFA Nacional Flag Senior), desde Crear participante en la
+plantilla de la Liga Norte: dos con el formulario [FEFA] Nacional y uno con el [FEFA] Extranjero.
+Después del alta: pagar la licencia FEFA y la de FEFAPA y mandar las autorizaciones a FEFAPA.
+
+- Buscar antes al jugador por su documento, por si ya tiene perfil.
+- Las autorizaciones se firman con el ok de cada uno con `fefapa/firmar_fefapa.py` (fuera de git), en
+  Segoe Script Bold (C:/Windows/Fonts/segoescb.ttf), por decisión de Luis.
+- Los datos y papeles de cada jugador, fuera de git: `fefapa/` y `docs/privado/`.
 
 ## Lo que el manual no dice
 

@@ -130,6 +130,106 @@ Lo que se presupuesta hay que gastarlo y justificarlo con facturas a nombre del 
     de 3.500 €, también en camisetas, lonas en casa y roldas de prensa (fotos de todo).
 14. Justificar como muy tarde el 31 de marzo de 2028 y dar de alta la cuenta en la Diputación.
 
+## Respuesta de la Diputación (24 nov 2026)
+
+Contestó Deportes (Servizo de Acción Social, Cultural e
+Deportes, 981 415 319 ext. 15319), a la consulta del 16/11. Lo dice "con carácter informativo".
+
+- **FO103B: no.** Solo cubre competiciones oficiales que organizan en Galicia las federaciones
+  gallegas del registro autonómico. La Liga Norte la organiza la FEFAPA (Asturias).
+- **FO103C: tampoco.** No basta con tener licencias estatales ni con jugar contra clubes de fuera:
+  la competición tiene que figurar como de ámbito estatal en el calendario de la federación
+  española, y la Liga Norte consta como competición territorial previa.
+- **El certificado de la FEFAPA no vale** para ninguna de las dos.
+- **Recomiendan la FO103A** (promoción y fomento: flag, sesiones en colegios), que no pide
+  certificado federativo. Plazo: **18 dic 2026, 14:00**. Es incompatible con las demás.
+
+**Con esto se cae el plan de la FO103C.** La única vía es la FO103A, que pide un presupuesto de
+gastos de al menos 5.000 € (ver "Conclusión") y se presenta antes del 18 de diciembre. Si se va
+a por ella, hay que adelantar los pasos 7, 9, 10 y 11 a la primera quincena de diciembre (con
+memoria de actividades de fomento en lugar de certificado de la FEFA).
+
+## FO103A al detalle (bases leídas el 25 nov 2026)
+
+Bases y convocatoria: resolución 2026/46566 del 27/10/2026, BDNS 939959 (PDF en
+infosubvenciones.es, documento 1550097). Justificación según la Ordenanza general (BOP 29/09/2025).
+
+**Qué se subvenciona** (cualquiera de las tres líneas, juntas o sueltas):
+1. Actividades de condición física, ocio activo, deporte popular y **competiciones no federadas**.
+2. Promoción del deporte y sus valores: **charlas, talleres, cursos, jornadas**.
+3. **Organizar competiciones**, federadas o no (organizar, no participar).
+
+Nada de la Liga Norte (participar en competición oficial federada está excluido).
+Todo entre el 1 ene y el 31 dic 2027 y dentro de la provincia.
+
+**Gastos que valen** (por cuenta): 600 material deportivo fungible · 607 trabajos de otras
+empresas · 621 alquiler de instalaciones, vehículos · 623 profesionales independientes
+(monitores con factura) · 624 transporte contratado a terceros (no coche particular) · 625
+seguros deportivos · 627 publicidad · 640/642 sueldos y SS del personal deportivo · 651 trofeos
+y medallas · 652 arbitraje · 656 inscripciones en competición no federada.
+- **El material no puede pasar del 50 % de lo justificado**: al menos la mitad tiene que ser
+  gasto de las actividades (campos, seguros, monitores, publicidad, trofeos…).
+- No valen: material inventariable, gastos generales del club, gestoría, comidas o celebraciones.
+
+**Dinero:** presupuesto de gastos entre 5.000 y 31.250 €; se pide entre el 20 % y el 80 %
+(entre 1.000 y 25.000 €). Ese porcentaje es el **coeficiente de financiamiento** y se queda fijo.
+- Lo que hay que justificar = ayuda concedida ÷ coeficiente. Si dan menos de lo pedido, se
+  justifica menos.
+- Si se justifica entre el 50 % y el 100 %, pagan la parte proporcional; **por debajo del 50 %,
+  nada**. O sea: con 5.000 € al 80 % (4.000 € pedidos), gastando 2.500 € cobraríamos 2.000 €.
+- **Se cobra después de justificar** (hasta el 31 mar 2028): el club adelanta el gasto. Hace
+  falta la cuenta del club para cobrar, no para pedir.
+
+**Puntos (100; si la comisión da menos de 10 de sus 30, fuera):**
+- Datos (70): coeficiente pedido (20; pedir menos puntúa más, presumiblemente) · ámbito local 5 /
+  comarcal 10 / provincial 15 · participación gratuita y abierta (10) · proporción de mujeres
+  entre los socios (10) · antigüedad del club (5) · habitantes del concello más pequeño donde se
+  haga algo (10; A Coruña puntúa poco, una actividad en un concello pequeño sube).
+- Comisión técnica (30): calidad de la memoria · **colaboración con otras entidades sin ánimo de
+  lucro y centros educativos** (colegios, ESN, universidades) · participación en las actividades
+  deportivas del Concello.
+
+**Requisitos al pedir:** 25 socios de pleno derecho (certificado del secretario con el número) ·
+junta directiva actualizada en el registro (si no, excluidos) · estatutos adaptados a la Ley
+3/2012 (sí) · al corriente con Hacienda y SS (se autoriza la consulta en SUBTEL).
+Documentos (modelos en SUBTEL): certificación del acuerdo de pedir, representación, cargos y nº
+de socios · memoria · declaraciones responsables.
+
+**Si la conceden:** gallego en todo lo de la actividad (carteles, redes) · logo de la Diputación
+(Pantone 2757C, o blanco sobre oscuro) en web/redes y en lo que se publique de las actividades,
+en dorsales y podios si los hay · si pasa de 3.500 €, lona de 3 × 1 m y roll-up en las
+actividades, y logo de 150 × 63 mm en la ropa subvencionada · si falta alguna prueba, −25 %.
+
+**Lo ya comprado no vale (25 nov 2026).** Solo cuentan facturas fechadas del 1 ene al 31 dic
+2027 (las de finales de año, hasta el 16 ene 2028). Pilones, balones, cinturones y conos sí
+entran como material fungible si se compran en 2027 y son para estas actividades. Ropa: solo la
+que se use en las actividades subvencionadas (camisetas de monitores, de un torneo), no la del
+equipo de la liga. Lo mínimo que hay que gastar para cobrar algo es la mitad del presupuesto
+(2.500 € con 5.000 €). Se puede justificar en cuanto salga la concesión definitiva en el BOP,
+sin esperar a 2028, y pagan como mucho 4 meses después de justificar. Anticipo: hasta el 50 %,
+pero con aval o garantía por el 120 % de lo anticipado (art. 31.3 de la Ordenanza).
+
+**Decidido (24 nov 2026): se va a por la FO103A.** Se prepara otro día, pero con margen para
+presentarla antes del 18 dic a las 14:00.
+
+## Plan FO103A (25 nov 2026)
+
+Borradores en `docs/privado/fo103a/` (fuera de git): `presupuesto.md` (5.000 €, se piden 4.000 €),
+`memoria.md` (en gallego, con huecos entre corchetes) y `alta-socio.pdf` (dos hojas por A4).
+Socios: cuota de ingreso de 5 € (decidido por Luis); no ve problema en llegar a 25.
+Actividades: colegios, 4 jornadas abiertas, torneo de verano y curso de arbitraje y monitores;
+alguna fuera de A Coruña (sin problema, dice Luis).
+
+1. **Ya:** imprimir las altas y recogerlas firmadas con los 5 € hasta pasar de 25 (mejor 30).
+   Apuntarlas en un libro o lista de socios (nombre, DNI, fecha de alta).
+2. **Ya:** entrar en SUBTEL (sede.dacoruna.gal) con el certificado de Luis y ver si deja actuar
+   por el club; bajar los modelos de memoria y de certificación (acuerdo, cargos y socios).
+3. Decidir el concello de fuera y llenar los huecos de la memoria (socios y socias, centros,
+   colaboraciones).
+4. Acuerdo de pedir la subvención (junta directiva) y certificado del secretario con el número
+   de socios.
+5. Presentar en SUBTEL **antes del 15 dic**, autorizando la consulta de Hacienda y SS.
+
 ## Siguiente paso
 
 1. Contar socios y decidir si se llega a 25 (o hacer socios antes de pedir).
